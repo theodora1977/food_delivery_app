@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"path": "../../simple-staff-management-program/food_delivery"
+		},
+		{
+			"name": "food-delivery-app-backend",
+			"path": "."
+		}
+	],
+	"settings": {
+		"CodeGPT.apiKey": "OpenAI",
+		"liveServer.settings.multiRootWorkspaceName": "food-delivery-app-backend"
+	}
+}

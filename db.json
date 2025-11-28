@@ -1,0 +1,28 @@
+{
+    "users": [
+        {
+            "name": "John Doe",
+            "email": "johndoe@example.com",
+            "password": "a_strong_password",
+            "id": "84a5cb28-f34d-4278-9391-1dcd08afc8bf"
+        },
+        {
+            "name": "onodugo",
+            "email": "theodora@gmail.com",
+            "password": "string",
+            "id": "e7fe853e-b442-46fa-aa8e-3045e30f8b6b"
+        }
+    ],
+    "restaurants": [],
+    "categories": [
+        "Italian"
+    ],
+    "food_items": [],
+    "orders": [],
+    "otps": [
+        {
+            "user_id": "84a5cb28-f34d-4278-9391-1dcd08afc8bf",
+            "code": "301414"
+        }
+    ]
+}
